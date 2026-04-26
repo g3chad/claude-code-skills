@@ -42,6 +42,10 @@ RIGHT (vertical):
 
 ## Workflow
 
+### 0. Discover existing plan docs
+
+If `docs/prd/` exists in the working directory, read any plan docs there before planning slices. Locked behaviors and any explicit testing-strategy section (e.g. a "§11 Testing strategy" or "Testing Decisions" block) define what needs covering. Don't re-derive what's already decided.
+
 ### 1. Planning
 
 Before writing any code:

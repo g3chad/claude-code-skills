@@ -66,3 +66,7 @@ A description of the things that are out of scope for this refactor.
 Any further notes about the refactor.
 
 </refactor-plan-template>
+
+### Multi-phase refactors
+
+If the plan splits naturally into more than three phases (e.g. Phase A → B → C → D), file each phase as its own issue linked to a parent tracking issue or PRD doc. This keeps any single issue grabable, reviewable, and shippable independently — and matches the PRD-driven workflow where phases are the unit of progress. Reference `docs/prd/<file>.md` from each phase issue if a parent PRD doc exists.

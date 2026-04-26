@@ -54,9 +54,11 @@ For each approved slice, create a GitHub issue using `gh issue create`. Use the 
 Create issues in dependency order (blockers first) so you can reference real issue numbers in the "Blocked by" field.
 
 <issue-template>
-## Parent
+## Source
 
-#<parent-issue-number> (if the source was a GitHub issue, otherwise omit this section)
+If the source was a GitHub issue: `## Parent` followed by `#<parent-issue-number>`.
+If the source was an in-repo PRD doc at `docs/prd/<file>.md`: `## Source` followed by a link to the doc (relative path or permalink).
+If both: include both. Omit the section if there is no parent.
 
 ## What to build
 

@@ -1,9 +1,9 @@
 ---
 name: to-prd
-description: Turn the current conversation context into a PRD and submit it as a GitHub issue. Use when user wants to create a PRD from the current context.
+description: Turn the current conversation context into a PRD and land it as an in-repo doc, a GitHub issue, or both. Use when user wants to create a PRD from the current context.
 ---
 
-This skill takes the current conversation context and codebase understanding and produces a PRD. Do NOT interview the user — just synthesize what you already know.
+This skill takes the current conversation context and codebase understanding and produces a PRD. Don't run a full intake interview — synthesize what you already know. DO check assumptions about modules and tests with the user before writing.
 
 ## Process
 
@@ -15,7 +15,13 @@ A deep module (as opposed to a shallow module) is one which encapsulates a lot o
 
 Check with the user that these modules match their expectations. Check with the user which modules they want tests written for.
 
-3. Write the PRD using the template below and submit it as a GitHub issue.
+3. Write the PRD using the template below. Ask the user where it should land:
+
+   - `docs/prd/<slug>.md` — in-repo doc (the convention for ongoing/architecture PRDs that evolve over time and may have ✓ Locked / ⏳ Open markers)
+   - A new GitHub issue — for one-off feature PRDs
+   - Both — in-repo doc plus a tracking issue that links to the doc
+
+   If `docs/prd/` already exists in the working directory, default to the in-repo doc. Otherwise default to a GitHub issue.
 
 <prd-template>
 
