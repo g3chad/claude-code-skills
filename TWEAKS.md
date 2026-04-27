@@ -19,6 +19,11 @@ Tracks divergence from [mattpocock/skills](https://github.com/mattpocock/skills)
 
 - **Added "Multi-phase refactors" guidance** — if the plan splits into >3 phases, file each phase as its own issue linked to a parent tracking issue or PRD doc.
 
+## grill-me/SKILL.md
+
+- **Two-turn pattern instead of one.** Upstream: ask + provide recommendation in one turn. Local: gather narrow clarifying inputs first (one per turn), then conclude with "Based on what you said, the answer is X not Y. Sound right?" Pattern enforces lower cognitive load per turn.
+- **Added terseness rule** — no tradeoff tables, code dumps, or multi-section essays unless explicitly asked.
+
 ## All others
 
 Unchanged from upstream.
